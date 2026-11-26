@@ -40,4 +40,32 @@ Czas uniksowy to liczba sekund od 1 stycznia 1970 roku
 \section{Problem roku 2038}
 Problem roku 2038, to błąd w systemach komputerowych, który wystąpi 19 stycznia 2038 roku po godzinie 03:14:07 UTC
 
+\section{Suma potęg dwójki}
+
+\textbf{Teza.} Dla każdego $n \in \mathbb{N}$ zachodzi
+\begin{equation*}
+	\sum_{i=0}^{n} 2^i + 1 = 2^{n+1}.
+\end{equation*}
+
+\textbf{Dowód indukcyjny.} Niech $P(n)$ oznacza zdanie $\sum_{i=0}^{n} 2^i + 1 = 2^{n+1}$.
+
+\textbf{Krok bazowy.} Dla $n = 0$ lewa strona wynosi $2^0 + 1 = 2$, a prawa $2^{1} = 2$. Zatem $P(0)$ jest prawdziwe.
+
+\textbf{Założenie indukcyjne.} Załóżmy, że dla pewnego $k \in \mathbb{N}$ zachodzi $P(k)$, czyli
+\begin{equation*}
+	\sum_{i=0}^{k} 2^i + 1 = 2^{k+1}.
+\end{equation*}
+
+\textbf{Krok indukcyjny.} Pokażemy, że $P(k+1)$ też zachodzi. Mamy
+\begin{align*}
+	\sum_{i=0}^{k+1} 2^i + 1
+	&= \left(\sum_{i=0}^{k} 2^i + 1\right) + 2^{k+1} \\
+	&= 2^{k+1} + 2^{k+1} \\
+	&= 2 \cdot 2^{k+1} \\
+	&= 2^{(k+1)+1},
+\end{align*}
+gdzie w drugiej równości skorzystaliśmy z założenia indukcyjnego. Zatem $P(k+1)$ jest prawdziwe.
+
+Na mocy zasady indukcji matematycznej zdanie $P(n)$ jest prawdziwe dla każdego $n \in \mathbb{N}$.
+
 \end{document}
